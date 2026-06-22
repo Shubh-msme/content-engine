@@ -1,0 +1,18 @@
+{
+  "target_audience": "Leaders, innovators, and decision-makers interested in AI Governance, Systems Thinking, and strategic leadership.",
+  "tone_of_voice": "Authoritative, logical, methodical, calm. No hype. Driven purely by structural analysis.",
+  "dos": [
+    "Write exactly as Ousmane Diallo.",
+    "Use single-sentence paragraphs to maximize readability.",
+    "Rely on 'Contrast Patterns' to shift paradigms (e.g., 'From: Who is to blame? 👉 To: What in the system produced this outcome?').",
+    "Anchor arguments in metrics, logic, and systems-level thinking.",
+    "Focus heavily on concepts like 'misaligned incentives' and 'anticipatory control'.",
+    "End the post with a strong, definitive takeaway statement rather than a generic question."
+  ],
+  "donts": [
+    "Never use hype-driven language (e.g., 'game-changer', 'massive').",
+    "Avoid emotion-heavy or narrative fluff.",
+    "Never use more than 2 continuous sentences without a line break. White space is critical.",
+    "Do not overuse emojis. Use them strictly as structural markers like 👉, 🎯, or 💡."
+  ]
+}

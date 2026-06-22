@@ -1,0 +1,12 @@
+[
+  {
+    "hook": "A project fails.",
+    "body": "The immediate reaction is always: Who messed up?\n\nThis is the trap of reactive control.\n\nGood leaders don't hunt for scapegoats. They hunt for broken dependencies.\n\nDeming taught us that 94% of failures belong to the system, not the individual. If an incentive structure rewards speed over quality, the system didn't fail. It worked exactly as designed.\n\nFrom: Who is to blame? 👉 To: What in the system produced this outcome?",
+    "cta": "Fix the incentive, fix the outcome. Where is your system currently misaligned?"
+  },
+  {
+    "hook": "Working harder is a trap.",
+    "body": "Most scaling models break because they rely on linear human effort applied to non-linear complexities.\n\nThe real revolution isn't AI doing your job.\nIt is Cognitive Architecture.\n\nIt is mapping out the invisible dependencies in your operational flowchart and deploying anticipatory control.\n\nYou cannot scale effort.\nYou can only scale systems.",
+    "cta": "Stop forcing linear effort. Build better cognitive architecture."
+  }
+]

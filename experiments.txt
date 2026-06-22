@@ -1,0 +1,14 @@
+# HOOKS - First line styles to test
+hook_style: bold_statement
+
+# CONTENT TYPES - Format of the post
+content_type: myth_vs_truth
+
+# TONE - How the post sounds
+tone: professional
+
+# TOPIC - Leave empty to pick randomly from topics.txt
+topic:
+
+# LENGTH - How long the post should be
+length: medium
